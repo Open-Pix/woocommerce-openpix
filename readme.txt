@@ -4,7 +4,7 @@ Tags: woocommerce, openpix, payment, pix
 Requires at least: 4.0
 Tested up to: 6.9
 Requires PHP: 7.3
-Stable tag: 2.13.8
+Stable tag: 3.0.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -88,6 +88,11 @@ If you need to talk to our team, access the chat available on our website.
 5. Example of Expired Payment Order
 
 == Changelog ==
+
+= 3.0.0 - 2026-12-22 =
+
+- use woovi.com domains for the production API, plugin and platform URLs (#1448) (9c679c6f)
+- **svn-release:** increase maxBuffer to handle large SVN checkout output (3c33890f)
 
 = 2.13.8 - 2026-04-08 =
 
