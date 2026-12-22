@@ -35,7 +35,7 @@ function getOpenPixApiUrl()
     }
 
     // production
-    return 'https://api.openpix.com.br';
+    return 'https://api.woovi.com';
 }
 
 $correlationID = '8d6df0db26ed49f9a6953c89aaabdea4';

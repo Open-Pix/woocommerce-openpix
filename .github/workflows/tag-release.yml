@@ -18,7 +18,7 @@ jobs:
         run: |
           cat <<EOF > .env
           NODE_ENV=production
-          OPENPIX_PLUGIN_URL=https://plugin.openpix.com.br/v1/openpix.js
+          OPENPIX_PLUGIN_URL=https://plugin.woovi.com/v1/openpix.js
           SVN_USERNAME=${{ secrets.SVN_USERNAME }}
           SVN_PASSWORD=${{ secrets.SVN_PASSWORD }}
           SVN_REPO_URL=${{ secrets.SVN_REPO_URL }}

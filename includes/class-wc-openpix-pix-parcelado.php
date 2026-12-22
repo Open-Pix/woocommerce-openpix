@@ -267,7 +267,7 @@ class WC_OpenPix_Pix_Parcelado_Gateway extends WC_Payment_Gateway
         $registerLabel = sprintf(
             /* translators: %s: registration link */
             __('Open your account now %s', 'openpix-for-woocommerce'),
-            '<a target="_blank" href="https://app.openpix.com/register">https://app.openpix.com/register</a>'
+            '<a target="_blank" href="https://app.woovi.com/register">https://app.woovi.com/register</a>'
         );
 
         $documentationLabel = sprintf(
