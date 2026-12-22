@@ -6,9 +6,6 @@ rm **/*.po~ **/*.pot~
 # Get plugin version
 VERSION=$(grep -oP 'Version: \K[0-9.]+' openpix-for-woocommerce.php)
 
-# Install Composer dependencies (optimized for production)
-composer install --no-dev --optimize-autoloader
-
 if [ $1 != "prod" ]
   then
     zip -r woocommerce-openpix-$1-v$VERSION-$(date "+%Y-%m-%d:%H:%M").zip \
@@ -31,7 +28,6 @@ if [ $1 != "prod" ]
     includes/config/SandboxProdConfigStrategy.php \
     languages \
     templates \
-    vendor \
     openpix-for-woocommerce.php \
     readme.txt \
     LICENSE.txt
@@ -56,7 +52,6 @@ if [ $1 != "prod" ]
       includes/config/SandboxProdConfigStrategy.php \
       languages \
       templates \
-      vendor \
       openpix-for-woocommerce.php \
       readme.txt \
       LICENSE.txt
