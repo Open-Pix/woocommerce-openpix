@@ -32,7 +32,7 @@ class WC_OpenPix_Boleto_Block extends AbstractPaymentMethodType
             wp_register_script(
                 'wc-openpix-boleto-blocks-integration',
                 plugin_dir_url(__DIR__) .
-                    '/assets/' .
+                    'assets/' .
                     self::BOLETO_BLOCK_SCRIPT_FILENAME,
                 [
                     'wc-blocks-registry',
@@ -47,7 +47,11 @@ class WC_OpenPix_Boleto_Block extends AbstractPaymentMethodType
         }
 
         if (function_exists('wp_set_script_translations')) {
-            wp_set_script_translations('wc-openpix-boleto-blocks-integration');
+            wp_set_script_translations(
+                'wc-openpix-boleto-blocks-integration',
+                'openpix-for-woocommerce',
+                WC_OpenPix::get_plugin_path() . 'languages'
+            );
         }
 
         return ['wc-openpix-boleto-blocks-integration'];

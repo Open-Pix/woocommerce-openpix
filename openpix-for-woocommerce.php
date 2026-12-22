@@ -7,6 +7,7 @@
  * Author URI: https://openpix.com.br/
  * Version: 3.0.1
  * Text Domain: openpix-for-woocommerce
+ * Domain Path: /languages
  * WC tested up to: 11.4
  * Requires Plugins: woocommerce
  * License: GPLv2 or later
@@ -52,6 +53,18 @@ if ($wc_openpix_is_wc_active) {
 
     // init plugin
     add_action('plugins_loaded', 'woocommerce_openpix_init', 0);
+}
+
+// WordPress.org rejects translations for plugins that support WordPress < 4.6 and lack this call
+add_action('init', 'wc_openpix_load_textdomain', 0);
+
+function wc_openpix_load_textdomain()
+{
+    load_plugin_textdomain(
+        'openpix-for-woocommerce',
+        false,
+        dirname(plugin_basename(__FILE__)) . '/languages'
+    );
 }
 
 function woocommerce_openpix_init()
