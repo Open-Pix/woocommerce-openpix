@@ -5,7 +5,7 @@
   );
   var label =
     window.wp.htmlEntities.decodeEntities(settings.title) ||
-    window.wp.i18n.__('Boleto Bancário', 'openpix-for-woocommerce');
+    window.wp.i18n.__('Boleto', 'openpix-for-woocommerce');
 
   var Content = function (props) {
     var eventRegistration = props.eventRegistration;

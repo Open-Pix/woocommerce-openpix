@@ -199,16 +199,16 @@ class WC_OpenPix_Boleto_Gateway extends WC_Payment_Gateway
                 ),
             ],
             'environment' => [
-                'title' => __('Ambiente', 'openpix-for-woocommerce'),
+                'title' => __('Environment', 'openpix-for-woocommerce'),
                 'type' => 'select',
                 'description' => __(
-                    'Selecione o ambiente de integração',
+                    'Select the integration environment',
                     'openpix-for-woocommerce'
                 ),
                 'default' => 'prod',
                 'options' => [
-                    'sandbox-prod' => 'Sandbox',
-                    'prod' => 'Production',
+                    'sandbox-prod' => __('Sandbox', 'openpix-for-woocommerce'),
+                    'prod' => __('Production', 'openpix-for-woocommerce'),
                 ],
             ],
             'oneclick_section' => [
