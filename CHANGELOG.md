@@ -1,3 +1,10 @@
+#### 3.0.0 (2026-12-22)
+
+##### Bug Fixes
+
+*  use woovi.com domains for the production API, plugin and platform URLs (#1448) (9c679c6f)
+* **svn-release:**  increase maxBuffer to handle large SVN checkout output (3c33890f)
+
 #### 2.13.8 (2026-04-08)
 
 ##### Build System / Dependencies
