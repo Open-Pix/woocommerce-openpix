@@ -4,7 +4,7 @@ Tags: woocommerce, openpix, payment, pix
 Requires at least: 4.0
 Tested up to: 7.2
 Requires PHP: 7.3
-Stable tag: 3.0.1
+Stable tag: 3.0.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -88,6 +88,11 @@ If you need to talk to our team, access the chat available on our website.
 5. Example of Expired Payment Order
 
 == Changelog ==
+
+= 3.0.2 - 2026-12-22 =
+
+- make the plugin translatable on WordPress.org and complete Brazilian Portuguese (#1455) (b1331f08)
+- add Spanish and use English source text (#1456) (42889d03)
 
 = 3.0.1 - 2026-12-22 =
 

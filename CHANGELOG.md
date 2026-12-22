@@ -1,3 +1,13 @@
+#### 3.0.2 (2026-12-22)
+
+##### New Features
+
+*  **i18n:**  add Spanish and use English source text (#1456) (42889d03)
+
+##### Bug Fixes
+
+*  **i18n:**  make the plugin translatable on WordPress.org and complete pt_BR (#1455) (b1331f08)
+
 #### 3.0.1 (2026-12-22)
 
 ##### Chores
