@@ -2,7 +2,7 @@
 
 ##### Bug Fixes
 
-*  use woovi.com domains for the production API, plugin and platform URLs (#1448) (9c679c6f)
+*  use woovi.com domains for the production API, plugin and platform URLs (#1448) (9c679c6d)
 * **svn-release:**  increase maxBuffer to handle large SVN checkout output (3c33890f)
 
 #### 2.13.8 (2026-04-08)
