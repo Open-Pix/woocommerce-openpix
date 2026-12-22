@@ -180,7 +180,7 @@ class WC_OpenPix
             '</a>';
 
         $plugin_links[] =
-            '<a  target="_blank" href="https://app.openpix.com/register/?src=wordpress"> ' .
+            '<a  target="_blank" href="https://app.woovi.com/register/?src=wordpress"> ' .
             __('Sign up', 'openpix-for-woocommerce') .
             '</a>';
 
