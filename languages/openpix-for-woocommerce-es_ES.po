@@ -1,0 +1,521 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: OpenPix for WooCommerce\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/openpix-for-woocommerce\n"
+"POT-Creation-Date: 2026-12-22T14:18:21+00:00\n"
+"PO-Revision-Date: 2026-12-22 14:20+0000\n"
+"Last-Translator: OpenPix\n"
+"Language-Team: Spanish (Spain)\n"
+"Language: es_ES\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Domain: openpix-for-woocommerce\n"
+
+#. Plugin Name of the plugin
+#: openpix-for-woocommerce.php:4
+msgid "OpenPix for WooCommerce"
+msgstr "OpenPix para WooCommerce"
+
+#. Description of the plugin
+#: openpix-for-woocommerce.php:5 includes/class-wc-openpix-pix.php:78
+msgid "Accept Pix payments with real-time updates, seamless checkout, and automatic order status updates."
+msgstr "Acepta pagos con Pix con actualizaciones en tiempo real, un proceso de pago sin complicaciones y actualización automática del estado de los pedidos."
+
+#. Author of the plugin
+#: openpix-for-woocommerce.php:6
+msgid "OpenPix"
+msgstr "OpenPix"
+
+#. Author URI of the plugin
+#: openpix-for-woocommerce.php:7
+msgid "https://openpix.com.br/"
+msgstr "https://openpix.com.br/"
+
+#: includes/class-wc-openpix-boleto.php:67
+#: includes/class-wc-openpix-boleto.php:248
+msgid "OpenPix Boleto"
+msgstr "OpenPix Boleto"
+
+#: includes/class-wc-openpix-boleto.php:68
+msgid "Accept Boleto payments with real-time updates."
+msgstr "Acepta pagos con boleto con actualizaciones en tiempo real."
+
+#. translators: %s: webhook URL link
+#: includes/class-wc-openpix-boleto.php:144
+#: includes/class-wc-openpix-pix-crediary.php:255
+#: includes/class-wc-openpix-pix-parcelado.php:256
+#: includes/class-wc-openpix-pix.php:759
+#, php-format
+msgid "Use this Webhook URL to be registered at OpenPix: %s"
+msgstr "Usa esta URL de webhook para registrarla en OpenPix: %s"
+
+#. translators: %s: registration link
+#: includes/class-wc-openpix-boleto.php:157
+#: includes/class-wc-openpix-pix-crediary.php:268
+#: includes/class-wc-openpix-pix-parcelado.php:269
+#: includes/class-wc-openpix-pix.php:772
+#, php-format
+msgid "Open your account now %s"
+msgstr "Abre tu cuenta ahora %s"
+
+#. translators: %s: documentation link
+#: includes/class-wc-openpix-boleto.php:163
+#: includes/class-wc-openpix-pix.php:778
+#, php-format
+msgid "OpenPix integration %s with Woocommerce"
+msgstr "Integración de OpenPix %s con WooCommerce"
+
+#: includes/class-wc-openpix-boleto.php:172
+#: includes/class-wc-openpix-pix-crediary.php:280
+#: includes/class-wc-openpix-pix-parcelado.php:284
+#: includes/class-wc-openpix-pix.php:787
+msgid "Enable/Disable"
+msgstr "Activar/Desactivar"
+
+#: includes/class-wc-openpix-boleto.php:174
+msgid "Enable OpenPix Boleto"
+msgstr "Activar OpenPix Boleto"
+
+#: includes/class-wc-openpix-boleto.php:182
+#: includes/class-wc-openpix-pix-crediary.php:287
+#: includes/class-wc-openpix-pix-parcelado.php:291
+#: includes/class-wc-openpix-pix.php:794
+msgid "OpenPix Integration API"
+msgstr "API de integración de OpenPix"
+
+#. translators: %s: link to API documentation
+#: includes/class-wc-openpix-boleto.php:189
+#: includes/class-wc-openpix-pix-crediary.php:294
+#: includes/class-wc-openpix-pix-parcelado.php:298
+#: includes/class-wc-openpix-pix.php:801
+#, php-format
+msgid "Follow documentation to get your OpenPix AppID here %s."
+msgstr "Sigue la documentación para obtener tu AppID de OpenPix aquí: %s."
+
+#: includes/class-wc-openpix-boleto.php:194
+#: includes/class-wc-openpix-pix-crediary.php:299
+#: includes/class-wc-openpix-pix-parcelado.php:303
+#: includes/class-wc-openpix-pix.php:806
+msgid "OpenPix API Getting Started"
+msgstr "Primeros pasos con la API de OpenPix"
+
+#: includes/class-wc-openpix-boleto.php:202
+#: includes/class-wc-openpix-pix-crediary.php:307
+#: includes/class-wc-openpix-pix-parcelado.php:311
+#: includes/class-wc-openpix-pix.php:814
+msgid "Environment"
+msgstr "Entorno"
+
+#: includes/class-wc-openpix-boleto.php:204
+#: includes/class-wc-openpix-pix-crediary.php:309
+#: includes/class-wc-openpix-pix-parcelado.php:313
+#: includes/class-wc-openpix-pix.php:816
+msgid "Select the integration environment"
+msgstr "Selecciona el entorno de integración"
+
+#: includes/class-wc-openpix-boleto.php:210
+#: includes/class-wc-openpix-pix-crediary.php:315
+#: includes/class-wc-openpix-pix-parcelado.php:319
+#: includes/class-wc-openpix-pix.php:822
+msgid "Sandbox"
+msgstr "Sandbox"
+
+#: includes/class-wc-openpix-boleto.php:211
+#: includes/class-wc-openpix-pix-crediary.php:316
+#: includes/class-wc-openpix-pix-parcelado.php:320
+#: includes/class-wc-openpix-pix.php:823
+msgid "Production"
+msgstr "Producción"
+
+#: includes/class-wc-openpix-boleto.php:215
+#: includes/class-wc-openpix-pix-parcelado.php:324
+#: includes/class-wc-openpix-pix.php:827
+msgid "Authenticate on the platform using 1 click"
+msgstr "Autentícate en la plataforma con 1 clic"
+
+#: includes/class-wc-openpix-boleto.php:223
+#: includes/class-wc-openpix-pix-parcelado.php:332
+#: includes/class-wc-openpix-pix.php:835
+msgid "One Click Configuration"
+msgstr "Configuración en un clic"
+
+#: includes/class-wc-openpix-boleto.php:229
+#: includes/class-wc-openpix-pix-parcelado.php:338
+#: includes/class-wc-openpix-pix.php:841
+msgid "By pressing this button, you will be redirected to our platform where we will quickly configure a new integration."
+msgstr "Al pulsar este botón, se te redirigirá a nuestra plataforma, donde configuraremos rápidamente una nueva integración."
+
+#: includes/class-wc-openpix-boleto.php:236
+#: includes/class-wc-openpix-pix-crediary.php:338
+#: includes/class-wc-openpix-pix-parcelado.php:345
+#: includes/class-wc-openpix-pix.php:848
+msgid "AppID OpenPix"
+msgstr "AppID de OpenPix"
+
+#: includes/class-wc-openpix-boleto.php:242
+#: includes/class-wc-openpix-pix-crediary.php:348
+#: includes/class-wc-openpix-pix-parcelado.php:355
+#: includes/class-wc-openpix-pix.php:858
+msgid "Title"
+msgstr "Título"
+
+#: includes/class-wc-openpix-boleto.php:244
+#: includes/class-wc-openpix-pix-crediary.php:350
+#: includes/class-wc-openpix-pix-parcelado.php:357
+#: includes/class-wc-openpix-pix.php:860
+msgid "This controls the title which the user sees during checkout."
+msgstr "Controla el título que el usuario ve al finalizar la compra."
+
+#: includes/class-wc-openpix-boleto.php:252
+#: includes/class-wc-openpix-pix-crediary.php:361
+#: includes/class-wc-openpix-pix-parcelado.php:368
+#: includes/class-wc-openpix-pix.php:868
+msgid "Description"
+msgstr "Descripción"
+
+#: includes/class-wc-openpix-boleto.php:254
+#: includes/class-wc-openpix-pix-crediary.php:363
+#: includes/class-wc-openpix-pix-parcelado.php:370
+#: includes/class-wc-openpix-pix.php:870
+msgid "This controls the description which the user sees during checkout."
+msgstr "Controla la descripción que el usuario ve al finalizar la compra."
+
+#: includes/class-wc-openpix-boleto.php:258
+msgid "Pay with OpenPix Boleto"
+msgstr "Paga con boleto OpenPix"
+
+#: includes/class-wc-openpix-boleto.php:264
+#: includes/class-wc-openpix-pix-crediary.php:374
+#: includes/class-wc-openpix-pix-parcelado.php:381
+#: includes/class-wc-openpix-pix.php:878
+msgid "Order Button Text"
+msgstr "Texto del botón de pedido"
+
+#: includes/class-wc-openpix-boleto.php:266
+msgid "This controls the text which the user sees during checkout."
+msgstr "Controla el texto que el usuario ve al finalizar la compra."
+
+#: includes/class-wc-openpix-boleto.php:270
+msgid "Place Order"
+msgstr "Realizar el pedido"
+
+#: includes/class-wc-openpix-boleto.php:274
+msgid "Days After Due Date"
+msgstr "Días después del vencimiento"
+
+#: includes/class-wc-openpix-boleto.php:276
+msgid "Number of days after expiration that the boleto can still be paid."
+msgstr "Número de días después del vencimiento en que el boleto aún se puede pagar."
+
+#: includes/class-wc-openpix-boleto.php:283
+msgid "Interest (Juros) in Basis Points"
+msgstr "Intereses (juros) en puntos básicos"
+
+#: includes/class-wc-openpix-boleto.php:288
+msgid "Interest value in basis points (e.g., 100 = 1%)."
+msgstr "Valor de los intereses en puntos básicos (p. ej., 100 = 1%)."
+
+#: includes/class-wc-openpix-boleto.php:295
+msgid "Fines (Multa) in Basis Points"
+msgstr "Multa en puntos básicos"
+
+#: includes/class-wc-openpix-boleto.php:300
+msgid "Fines value in basis points (e.g., 200 = 2%)."
+msgstr "Valor de la multa en puntos básicos (p. ej., 200 = 2%)."
+
+#: includes/class-wc-openpix-boleto.php:307
+msgid "Change status after issuing the boleto to"
+msgstr "Cambiar el estado tras emitir el boleto a"
+
+#: includes/class-wc-openpix-boleto.php:316
+msgid "Order status after boleto charge is paid"
+msgstr "Estado del pedido tras el pago del boleto"
+
+#: includes/class-wc-openpix-boleto.php:325
+#: includes/class-wc-openpix-boleto.php:330
+msgid "Redirect URL after paid"
+msgstr "URL de redirección tras el pago"
+
+#: includes/class-wc-openpix-boleto.php:375
+msgid "Address is required for Boleto payment. Please check your billing address."
+msgstr "La dirección es obligatoria para pagar con boleto. Revisa tu dirección de facturación."
+
+#: includes/class-wc-openpix-boleto.php:494
+msgid "Boleto generated. Waiting for payment."
+msgstr "Boleto generado. Esperando el pago."
+
+#: includes/class-wc-openpix-boleto.php:789
+msgid "OpenPix: Boleto expired."
+msgstr "OpenPix: boleto vencido."
+
+#: includes/class-wc-openpix-boleto.php:919
+msgid "OpenPix: Boleto paid"
+msgstr "OpenPix: boleto pagado"
+
+#: includes/class-wc-openpix-pix-crediary.php:75
+msgid "OpenPix Crediary"
+msgstr "OpenPix Crediário"
+
+#: includes/class-wc-openpix-pix-crediary.php:76
+msgid "Discover Pix Crediary, an innovative system for managing your own credits charged through Pix. Agility, simplicity and security come together to create an innovative sales experience."
+msgstr "Descubre Pix Crediário, un sistema innovador para gestionar tus propios créditos cobrados mediante Pix. Agilidad, sencillez y seguridad se unen para crear una experiencia de venta innovadora."
+
+#: includes/class-wc-openpix-pix-crediary.php:175
+#: includes/class-wc-openpix-pix-crediary.php:213
+#: includes/class-wc-openpix-pix-parcelado.php:176
+#: includes/class-wc-openpix-pix-parcelado.php:214
+#: includes/class-wc-openpix-pix.php:218 includes/class-wc-openpix-pix.php:256
+msgid "Error refunding charge"
+msgstr "Error al reembolsar el cobro"
+
+#: includes/class-wc-openpix-pix-crediary.php:192
+#: includes/class-wc-openpix-pix-crediary.php:682
+#: includes/class-wc-openpix-pix-parcelado.php:193
+#: includes/class-wc-openpix-pix-parcelado.php:689
+#: includes/class-wc-openpix-pix.php:235 includes/class-wc-openpix-pix.php:1241
+msgid "Invalid AppID"
+msgstr "AppID no válido."
+
+#. translators: %s: documentation link
+#: includes/class-wc-openpix-pix-crediary.php:274
+#, php-format
+msgid "See more about Pix Crediary %s"
+msgstr "Más información sobre Pix Crediário %s"
+
+#: includes/class-wc-openpix-pix-crediary.php:282
+#: includes/class-wc-openpix-pix-parcelado.php:286
+#: includes/class-wc-openpix-pix.php:789
+msgid "Enable OpenPix"
+msgstr "Activar OpenPix"
+
+#: includes/class-wc-openpix-pix-crediary.php:320
+msgid "Authenticate on the platform"
+msgstr "Autentícate en la plataforma"
+
+#: includes/class-wc-openpix-pix-crediary.php:344
+#: includes/class-wc-openpix-pix-parcelado.php:351
+#: includes/class-wc-openpix-pix.php:854
+msgid "Configure labels"
+msgstr "Configurar textos"
+
+#: includes/class-wc-openpix-pix-crediary.php:355
+#: includes/class-wc-openpix-pix-crediary.php:368
+#: includes/class-wc-openpix-pix-crediary.php:381
+msgid "Pay with Pix Crediary"
+msgstr "Paga con Pix Crediário"
+
+#: includes/class-wc-openpix-pix-crediary.php:376
+#: includes/class-wc-openpix-pix-parcelado.php:383
+#: includes/class-wc-openpix-pix.php:880
+msgid "This controls the order button payment label."
+msgstr "Controla el texto del botón de pago del pedido."
+
+#: includes/class-wc-openpix-pix-crediary.php:387
+#: includes/class-wc-openpix-pix-parcelado.php:394
+#: includes/class-wc-openpix-pix.php:888
+msgid "Configure Webhook integration"
+msgstr "Configurar la integración del webhook"
+
+#: includes/class-wc-openpix-pix-crediary.php:395
+#: includes/class-wc-openpix-pix-parcelado.php:402
+#: includes/class-wc-openpix-pix.php:896
+msgid "Webhook Status"
+msgstr "Estado del webhook"
+
+#: includes/class-wc-openpix-pix-crediary.php:396
+#: includes/class-wc-openpix-pix-parcelado.php:403
+#: includes/class-wc-openpix-pix.php:897
+msgid "Status "
+msgstr "Estado "
+
+#: includes/class-wc-openpix-pix-crediary.php:399
+#: includes/class-wc-openpix-pix-parcelado.php:406
+#: includes/class-wc-openpix-pix.php:900
+msgid "Configure order status"
+msgstr "Configurar el estado del pedido"
+
+#: includes/class-wc-openpix-pix-crediary.php:406
+#: includes/class-wc-openpix-pix-parcelado.php:413
+#: includes/class-wc-openpix-pix.php:907
+msgid "Change status after issuing the pix to"
+msgstr "Cambiar el estado tras emitir el Pix a"
+
+#: includes/class-wc-openpix-pix-crediary.php:415
+#: includes/class-wc-openpix-pix-parcelado.php:422
+#: includes/class-wc-openpix-pix.php:916
+msgid "Order status after pix charge is paid"
+msgstr "Estado del pedido tras el pago del Pix"
+
+#: includes/class-wc-openpix-pix-crediary.php:428
+#: includes/class-wc-openpix-pix-parcelado.php:435
+#: includes/class-wc-openpix-pix.php:941
+msgid "Configure now with one click"
+msgstr "Configurar ahora con un clic"
+
+#: includes/class-wc-openpix-pix-crediary.php:576
+#: includes/class-wc-openpix-pix-parcelado.php:583
+#: includes/class-wc-openpix-pix.php:1127
+msgid "Invalid Birthdate"
+msgstr "Fecha de nacimiento no válida"
+
+#. translators: %s: validation error message
+#: includes/class-wc-openpix-pix-crediary.php:625
+#: includes/class-wc-openpix-pix-parcelado.php:632
+#: includes/class-wc-openpix-pix.php:1176
+#, php-format
+msgid "Order with Error: %s"
+msgstr "Pedido con error: %s"
+
+#: includes/class-wc-openpix-pix-crediary.php:665
+#: includes/class-wc-openpix-pix-crediary.php:699
+#: includes/class-wc-openpix-pix-parcelado.php:672
+#: includes/class-wc-openpix-pix-parcelado.php:706
+#: includes/class-wc-openpix-pix.php:1224
+#: includes/class-wc-openpix-pix.php:1258
+msgid "Error creating Pix, try again"
+msgstr "Error al crear el Pix, inténtalo de nuevo"
+
+#: includes/class-wc-openpix-pix-crediary.php:734
+#: includes/class-wc-openpix-pix-parcelado.php:741
+#: includes/class-wc-openpix-pix.php:1293
+msgid "OpenPix: The Pix was issued but has not been paid yet."
+msgstr "OpenPix: el Pix se ha emitido, pero aún no se ha pagado."
+
+#. translators: %1$s: payment link URL, %2$s: payment link URL
+#: includes/class-wc-openpix-pix-crediary.php:743
+#: includes/class-wc-openpix-pix-parcelado.php:750
+#: includes/class-wc-openpix-pix.php:1302
+#, php-format
+msgid "OpenPix: Payment link: <a href=\"%1$s\">%2$s</a>"
+msgstr "OpenPix: enlace de pago: <a href=\"%1$s\">%2$s</a>"
+
+#: includes/class-wc-openpix-pix-crediary.php:771
+#: includes/class-wc-openpix-pix-parcelado.php:778
+#: includes/class-wc-openpix-pix.php:1330
+msgid "Security check failed."
+msgstr "Error en la comprobación de seguridad."
+
+#: includes/class-wc-openpix-pix-crediary.php:780
+#: includes/class-wc-openpix-pix-parcelado.php:787
+#: includes/class-wc-openpix-pix.php:1339
+msgid "You do not have permission to perform this action."
+msgstr "No tienes permiso para realizar esta acción."
+
+#: includes/class-wc-openpix-pix-crediary.php:885
+#: includes/class-wc-openpix-pix-parcelado.php:893
+#: includes/class-wc-openpix-pix.php:1444
+msgid "Order"
+msgstr "Pedido"
+
+#: includes/class-wc-openpix-pix-crediary.php:1081
+#: includes/class-wc-openpix-pix-parcelado.php:1089
+#: includes/class-wc-openpix-pix.php:442
+msgid "App ID already configured"
+msgstr "El App ID ya está configurado"
+
+#: includes/class-wc-openpix-pix-crediary.php:1093
+#: includes/class-wc-openpix-pix-parcelado.php:1101
+#: includes/class-wc-openpix-pix.php:454
+msgid "App ID is required"
+msgstr "El App ID es obligatorio"
+
+#: includes/class-wc-openpix-pix-crediary.php:1257
+#: includes/class-wc-openpix-pix-parcelado.php:1249
+#: includes/class-wc-openpix-pix.php:619
+msgid "OpenPix: Transaction paid"
+msgstr "OpenPix: transacción pagada"
+
+#: includes/class-wc-openpix-pix-parcelado.php:73
+msgid "OpenPix Parcelado"
+msgstr "OpenPix Parcelado"
+
+#: includes/class-wc-openpix-pix-parcelado.php:77
+msgid "OpenPix Parcelado is an innovative payment method that allows your customers to pay a 50% down payment for the Pix and divide the remainder of the purchase up to 4x on the card. The process is completely online, fast and easy, with a native anti-fraud system for total security."
+msgstr "OpenPix Parcelado es un método de pago innovador que permite a tus clientes pagar una entrada del 50% con Pix y dividir el resto de la compra en hasta 4 cuotas con tarjeta. El proceso es totalmente en línea, rápido y sencillo, con un sistema antifraude nativo para una seguridad total."
+
+#. translators: %s: documentation link
+#: includes/class-wc-openpix-pix-parcelado.php:275
+#, php-format
+msgid "See more about OpenPix Parcelado %s"
+msgstr "Más información sobre OpenPix Parcelado %s"
+
+#: includes/class-wc-openpix-pix-parcelado.php:362
+#: includes/class-wc-openpix-pix-parcelado.php:375
+#: includes/class-wc-openpix-pix-parcelado.php:388
+msgid "Pay with Pix and Credit Card"
+msgstr "Paga con Pix y tarjeta de crédito"
+
+#: includes/class-wc-openpix-pix.php:77
+msgid "OpenPix Pix"
+msgstr "OpenPix Pix"
+
+#: includes/class-wc-openpix-pix.php:865 includes/class-wc-openpix-pix.php:875
+#: includes/class-wc-openpix-pix.php:885
+msgid "Pay with Pix"
+msgstr "Paga con Pix"
+
+#: includes/class-wc-openpix-pix.php:925
+msgid "Configure actions"
+msgstr "Configurar acciones"
+
+#: includes/class-wc-openpix-pix.php:930
+msgid "Redirect URL after confirmation of payment"
+msgstr "URL de redirección tras la confirmación del pago"
+
+#: includes/class-wc-openpix-pix.php:934
+msgid "Redirect URL "
+msgstr "URL de redirección "
+
+#: includes/class-wc-openpix-pix.php:948
+msgid "Not configured"
+msgstr "No configurado"
+
+#: openpix-for-woocommerce.php:154
+msgid "Settings Pix"
+msgstr "Ajustes de Pix"
+
+#: openpix-for-woocommerce.php:165
+msgid "Settings Parcelado"
+msgstr "Ajustes de Parcelado"
+
+#: openpix-for-woocommerce.php:176
+msgid "Settings Pix Crediary"
+msgstr "Ajustes de Pix Crediário"
+
+#: openpix-for-woocommerce.php:187
+msgid "Settings Boleto"
+msgstr "Ajustes de Boleto"
+
+#: openpix-for-woocommerce.php:192
+msgid "Documentation"
+msgstr "Documentación"
+
+#: openpix-for-woocommerce.php:197
+msgid "Sign up"
+msgstr "Regístrate"
+
+#: openpix-for-woocommerce.php:395
+msgid "is not yet compatible with WooCommerce Checkout Blocks. To avoid issues, please use the Classic Checkout."
+msgstr "aún no es compatible con los bloques de pago de WooCommerce. Para evitar problemas, usa el proceso de pago clásico."
+
+#: assets/boleto-block.js:8
+msgid "Boleto"
+msgstr "Boleto"
+
+#: assets/boleto-block.js:30
+msgid "CPF/CNPJ is required."
+msgstr "El CPF/CNPJ es obligatorio."
+
+#: assets/boleto-block.js:61 assets/boleto-block.js:69
+msgid "CPF/CNPJ"
+msgstr "CPF/CNPJ"
+
+#: assets/boleto-block.js:99 assets/pix-block.js:21
+msgid "Continue"
+msgstr "Continuar"
+
+#: assets/pix-block.js:8
+msgid "Checkout Pix"
+msgstr "Checkout Pix"

@@ -811,16 +811,16 @@ class WC_OpenPix_Pix_Gateway extends WC_Payment_Gateway
                 ),
             ],
             'environment' => [
-                'title' => __('Ambiente', 'openpix-for-woocommerce'),
+                'title' => __('Environment', 'openpix-for-woocommerce'),
                 'type' => 'select',
                 'description' => __(
-                    'Selecione o ambiente de integração',
+                    'Select the integration environment',
                     'openpix-for-woocommerce'
                 ),
                 'default' => 'prod',
                 'options' => [
-                    'sandbox-prod' => 'Sandbox',
-                    'prod' => 'Production',
+                    'sandbox-prod' => __('Sandbox', 'openpix-for-woocommerce'),
+                    'prod' => __('Production', 'openpix-for-woocommerce'),
                 ],
             ],
             'oneclick_section' => [
@@ -1291,7 +1291,7 @@ class WC_OpenPix_Pix_Gateway extends WC_Payment_Gateway
         $order->update_status(
             $this->status_when_waiting,
             __(
-                'OpenPix: The Pix was emitted but not paied yet.',
+                'OpenPix: The Pix was issued but has not been paid yet.',
                 'openpix-for-woocommerce'
             )
         );

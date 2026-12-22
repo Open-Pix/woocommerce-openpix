@@ -8,7 +8,7 @@ msgstr ""
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"POT-Creation-Date: 2026-12-22T14:14:29+00:00\n"
+"POT-Creation-Date: 2026-12-22T14:18:21+00:00\n"
 "Project-Id-Version: OpenPix for WooCommerce 3.0.1\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/openpix-for-woocommerce\n"
 "X-Domain: openpix-for-woocommerce\n"
@@ -107,14 +107,28 @@ msgstr ""
 #: includes/class-wc-openpix-pix-crediary.php:307
 #: includes/class-wc-openpix-pix-parcelado.php:311
 #: includes/class-wc-openpix-pix.php:814
-msgid "Ambiente"
+msgid "Environment"
 msgstr ""
 
 #: includes/class-wc-openpix-boleto.php:204
 #: includes/class-wc-openpix-pix-crediary.php:309
 #: includes/class-wc-openpix-pix-parcelado.php:313
 #: includes/class-wc-openpix-pix.php:816
-msgid "Selecione o ambiente de integração"
+msgid "Select the integration environment"
+msgstr ""
+
+#: includes/class-wc-openpix-boleto.php:210
+#: includes/class-wc-openpix-pix-crediary.php:315
+#: includes/class-wc-openpix-pix-parcelado.php:319
+#: includes/class-wc-openpix-pix.php:822
+msgid "Sandbox"
+msgstr ""
+
+#: includes/class-wc-openpix-boleto.php:211
+#: includes/class-wc-openpix-pix-crediary.php:316
+#: includes/class-wc-openpix-pix-parcelado.php:320
+#: includes/class-wc-openpix-pix.php:823
+msgid "Production"
 msgstr ""
 
 #: includes/class-wc-openpix-boleto.php:215
@@ -370,7 +384,7 @@ msgstr ""
 #: includes/class-wc-openpix-pix-crediary.php:734
 #: includes/class-wc-openpix-pix-parcelado.php:741
 #: includes/class-wc-openpix-pix.php:1293
-msgid "OpenPix: The Pix was emitted but not paied yet."
+msgid "OpenPix: The Pix was issued but has not been paid yet."
 msgstr ""
 
 #. translators: %1$s: payment link URL, %2$s: payment link URL
@@ -492,7 +506,7 @@ msgid "is not yet compatible with WooCommerce Checkout Blocks. To avoid issues, 
 msgstr ""
 
 #: assets/boleto-block.js:8
-msgid "Boleto Bancário"
+msgid "Boleto"
 msgstr ""
 
 #: assets/boleto-block.js:30
