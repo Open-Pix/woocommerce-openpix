@@ -5,7 +5,7 @@
   );
   var label =
     window.wp.htmlEntities.decodeEntities(settings.title) ||
-    window.wp.i18n.__('Boleto Bancário', 'woocommerce-openpix');
+    window.wp.i18n.__('Boleto Bancário', 'openpix-for-woocommerce');
 
   var Content = function (props) {
     var eventRegistration = props.eventRegistration;
@@ -27,7 +27,7 @@
           if (!taxID) {
             return {
               type: emitResponse.responseTypes.ERROR,
-              message: __('CPF/CNPJ is required.', 'woocommerce-openpix'),
+              message: __('CPF/CNPJ is required.', 'openpix-for-woocommerce'),
             };
           }
           return {
@@ -58,7 +58,7 @@
       createElement(
         'p',
         {
-          'aria-label': __('CPF/CNPJ', 'woocommerce-openpix'),
+          'aria-label': __('CPF/CNPJ', 'openpix-for-woocommerce'),
           htmlFor: 'openpix-boleto-tax-id',
           style: {
             display: 'block',
@@ -66,7 +66,7 @@
             fontWeight: '600',
           },
         },
-        __('CPF/CNPJ', 'woocommerce-openpix'),
+        __('CPF/CNPJ', 'openpix-for-woocommerce'),
       ),
 
       createElement(
@@ -96,7 +96,7 @@
     canMakePayment: function () {
       return true;
     },
-    placeOrderButtonLabel: window.wp.i18n.__('Continue', 'woocommerce-openpix'),
+    placeOrderButtonLabel: window.wp.i18n.__('Continue', 'openpix-for-woocommerce'),
     ariaLabel: label,
     supports: {
       features: settings.supports,

@@ -5,7 +5,7 @@
   );
   var label =
     window.wp.htmlEntities.decodeEntities(data.title) ||
-    window.wp.i18n.__('Checkout Pix', 'woocommerce-openpix');
+    window.wp.i18n.__('Checkout Pix', 'openpix-for-woocommerce');
 
   var content = function (data) {
     return window.wp.htmlEntities.decodeEntities(data.description || '');
@@ -18,7 +18,7 @@
     canMakePayment: function () {
       return true;
     },
-    placeOrderButtonLabel: window.wp.i18n.__('Continue', 'woocommerce-openpix'),
+    placeOrderButtonLabel: window.wp.i18n.__('Continue', 'openpix-for-woocommerce'),
     ariaLabel: label,
     supports: {
       features: data.supports,
