@@ -519,7 +519,8 @@ class WC_OpenPix_Boleto_Gateway extends WC_Payment_Gateway
 
     public function formatPhone($phone)
     {
-        $cleanNumber = preg_replace('/\D+/', '', $phone);
+        // Drop the leading 0 some shoppers type before the area code
+        $cleanNumber = ltrim(preg_replace('/\D+/', '', $phone), '0');
 
         // Format as a Brazilian (BR) number
         // Assuming input might be like 11999999999 or 5511999999999
