@@ -1,3 +1,14 @@
+#### 3.0.1 (2026-12-22)
+
+##### Chores
+
+*  mark as tested with WordPress 7.2 and WooCommerce 11.4 (#1451) (fc929015)
+*  remove bundled libphonenumber from the plugin (#1452) (2aa879ba)
+
+##### Bug Fixes
+
+*  drop leading zero from boleto phone numbers (#1453) (3bc09861)
+
 #### 3.0.0 (2026-12-22)
 
 ##### Bug Fixes
