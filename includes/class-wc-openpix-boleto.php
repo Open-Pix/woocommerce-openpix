@@ -521,30 +521,7 @@ class WC_OpenPix_Boleto_Gateway extends WC_Payment_Gateway
     {
         $cleanNumber = preg_replace('/\D+/', '', $phone);
 
-        // Check if libphonenumber exists or try to load it
-        if (!class_exists('libphonenumber\PhoneNumberUtil')) {
-            if (file_exists(__DIR__ . '/../vendor/autoload.php')) {
-                require_once __DIR__ . '/../vendor/autoload.php';
-            }
-        }
-
-        if (class_exists('libphonenumber\PhoneNumberUtil')) {
-            $phoneUtil = \libphonenumber\PhoneNumberUtil::getInstance();
-            try {
-                $numberProto = $phoneUtil->parse($cleanNumber, 'BR');
-                if ($phoneUtil->isValidNumber($numberProto)) {
-                    $formattedNumber = $phoneUtil->format(
-                        $numberProto,
-                        \libphonenumber\PhoneNumberFormat::E164
-                    );
-                    return ltrim($formattedNumber, '+');
-                }
-            } catch (\libphonenumber\NumberParseException $e) {
-                // Ignore error and fall through to manual formatting
-            }
-        }
-
-        // Manual fallback formatting for Brazil (BR)
+        // Format as a Brazilian (BR) number
         // Assuming input might be like 11999999999 or 5511999999999
         if (strlen($cleanNumber) >= 10 && strlen($cleanNumber) <= 11) {
             // Add Brazil country code if missing

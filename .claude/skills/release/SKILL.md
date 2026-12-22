@@ -108,7 +108,6 @@ svn ci tags/<NEW_VERSION> -m "version <NEW_VERSION>" --username "$SVN_USERNAME" 
 
 5. Verify: `svn ls https://plugins.svn.wordpress.org/openpix-for-woocommerce/tags/<NEW_VERSION>/`
 
-**Note:** SVN commits can take several minutes due to the vendor/ directory.
 
 ### Step 5: Publish GitHub Release with asset
 
