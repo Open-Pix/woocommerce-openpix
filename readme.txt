@@ -4,7 +4,7 @@ Tags: woocommerce, openpix, payment, pix
 Requires at least: 4.0
 Tested up to: 7.2
 Requires PHP: 7.3
-Stable tag: 3.0.0
+Stable tag: 3.0.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -88,6 +88,12 @@ If you need to talk to our team, access the chat available on our website.
 5. Example of Expired Payment Order
 
 == Changelog ==
+
+= 3.0.1 - 2026-12-22 =
+
+- mark as tested with WordPress 7.2 and WooCommerce 11.4 (#1451) (fc929015)
+- remove bundled libphonenumber from the plugin (#1452) (2aa879ba)
+- drop leading zero from boleto phone numbers (#1453) (3bc09861)
 
 = 3.0.0 - 2026-12-22 =
 

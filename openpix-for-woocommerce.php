@@ -5,7 +5,7 @@
  * Description: Accept Pix payments with real-time updates, seamless checkout, and automatic order status updates.
  * Author: OpenPix
  * Author URI: https://openpix.com.br/
- * Version: 3.0.0
+ * Version: 3.0.1
  * Text Domain: openpix-for-woocommerce
  * WC tested up to: 11.4
  * Requires Plugins: woocommerce
@@ -61,7 +61,7 @@ function woocommerce_openpix_init()
 
 class WC_OpenPix
 {
-    const VERSION = '3.0.0';
+    const VERSION = '3.0.1';
 
     protected static $instance = null;
 
