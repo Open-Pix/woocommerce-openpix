@@ -2,7 +2,7 @@
 Contributors: sibeliusseraphini
 Tags: woocommerce, openpix, payment, pix
 Requires at least: 4.0
-Tested up to: 6.9
+Tested up to: 7.2
 Requires PHP: 7.3
 Stable tag: 3.0.0
 License: GPLv2 or later

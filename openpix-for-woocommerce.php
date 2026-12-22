@@ -7,7 +7,7 @@
  * Author URI: https://openpix.com.br/
  * Version: 3.0.0
  * Text Domain: openpix-for-woocommerce
- * WC tested up to: 8.2.2
+ * WC tested up to: 11.4
  * Requires Plugins: woocommerce
  * License: GPLv2 or later
  * License URI: https://www.gnu.org/licenses/gpl-2.0.html
